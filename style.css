@@ -20,3 +20,9 @@
 #site-privacy p{max-width:750px}
 footer section{flex-wrap:wrap}
 @media(max-width:700px){.mast section{flex-direction:column-reverse;align-items:flex-start;padding:32px 0;gap:22px}.mast .icon{width:72px}.mast p{font-size:17px}.panels{grid-template-columns:1fr}.panels article{padding:22px}.product .btn{margin:0}.jump{font-size:14px}}
+
+.example,.faq{margin-top:1.25rem;padding:1.1rem;border-radius:14px;background:#eef6fa;color:#16364a;line-height:1.55}
+.example{border-left:4px solid #078272}
+.example p,.faq p{margin:.55rem 0 0;font-size:1rem}
+.faq summary{cursor:pointer;font-weight:700}
+.faq summary:focus-visible{outline:3px solid #078272;outline-offset:4px}
