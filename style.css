@@ -26,3 +26,10 @@ footer section{flex-wrap:wrap}
 .example p,.faq p{margin:.55rem 0 0;font-size:1rem}
 .faq summary{cursor:pointer;font-weight:700}
 .faq summary:focus-visible{outline:3px solid #078272;outline-offset:4px}
+
+#finder:not([hidden]){display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-top:18px}
+#query{flex:1 1 180px;min-width:0;max-width:440px;border:1px solid #607789;border-radius:12px;padding:12px;font:16px Arial;background:white;color:#102c44}
+#results{font-size:15px;color:#405468}
+#apps :focus-visible{outline:3px solid #00756b;outline-offset:3px}
+@media(max-width:600px){#results{flex-basis:100%}}
+@media(prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
